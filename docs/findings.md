@@ -31,3 +31,36 @@ Source: [sql/04_revenue_analysis.sql](../sql/04_revenue_analysis.sql)
 - **What to do:** contact the UK customers to find out what changed.
 
 **Do not read much into single months.** Monthly orders range from 5 to 22, so growth swings widely. January 2018 shows 537.9% growth only because December 2017 had 5 orders. Use yearly figures or the 3-month average. (Query 2)
+
+## Customers
+
+Source: [sql/05_customer_analysis.sql](../sql/05_customer_analysis.sql)
+
+### 5. Sixteen customers are at risk of leaving
+
+- **What happened:** 16 of 59 customers have not ordered for more than 180 days. They account for 1,184.04 of past revenue, or 25.1%. (Queries 2 and 3)
+- **Why it matters:** three of them are in the top third by revenue: François Tremblay (Montréal), Enrique Muñoz (Madrid) and Luis Rojas (Santiago).
+- **What to do:** contact these three first, then work down the list in query 2.
+- **Estimated impact:** about 74 a year, or 6.5% of 2020 revenue. This assumes that the 16 customers would return to their average yearly spend (1,184.04 / 4 years = 296.01) and that one in four does so. The one-in-four rate is an assumption, not a result. Some of these customers also ordered in early 2020, so not all of it would be extra revenue.
+
+This list is a warning, not proof of loss. About 26% of past gaps between orders were longer than 180 days, and those customers came back.
+
+### 6. Revenue is spread across many customers
+
+- **What happened:** the top 20% of customers (12 of 59) bring in 27.9% of revenue. (Query 6)
+- **Why it matters:** the common "80/20" pattern does not apply here. Losing one top customer would hurt less than a general drop in ordering.
+- **What to do:** run retention offers for all customers rather than a small VIP programme.
+
+### 7. Customers stay, but fewer than half reorder within 90 days
+
+- **What happened:** all 59 customers have ordered more than once. Even so, only 44.4% of orders were followed by another within 90 days. The yearly rate stayed between 42.3% and 47.0%. The 2020 figure covers orders up to 1 October only. (Query 4)
+- **Why it matters:** the store keeps its customers, so ordering more often is the clearer chance to grow.
+- **What to do:** test a reminder or offer between 60 and 90 days after an order, and track the 90-day repeat rate.
+
+### 8. Most customers are still buying in their third year
+
+- **What happened:** of the 37 customers who first ordered in January to March 2017, 95% ordered in their second year and 92% in their third. (Query 5)
+- **Why it matters:** the store has gained few new customers. 57 of the 59 placed their first recorded order in 2017, and none first ordered after June 2018.
+- **What to do:** keep existing customers buying, and consider a separate budget for finding new ones.
+
+The data starts in January 2017, so some of these customers may have joined earlier. The other groups have between 1 and 9 customers, which is too few to compare.
