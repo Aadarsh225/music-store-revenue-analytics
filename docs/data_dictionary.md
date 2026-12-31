@@ -105,3 +105,17 @@ erDiagram
 | media_type | 5 | media_type_id (integer, PK), name (text) |
 | playlist | 18 | playlist_id (integer, PK), name (text). Four names appear twice. |
 | playlist_track | 8,715 | playlist_id (integer, FK to playlist), track_id (integer, FK to track). Both columns together form the PK. |
+
+## Reporting views
+
+These views are in the `reporting` schema and form a star schema: one table of sales surrounded by tables that describe them. All analysis and the Power BI dashboard use them.
+
+| View | One row per | Rows | Key |
+|---|---|---|---|
+| fact_sales | Invoice line | 4,757 | invoice_line_id |
+| dim_customer | Customer | 59 | customer_id |
+| dim_track | Track, including unsold tracks | 3,503 | track_id |
+| dim_employee | Employee | 9 | employee_id |
+| dim_date | Day from 1 January 2017 to 31 December 2020 | 1,461 | date_key |
+
+`fact_sales` joins to each dimension by its key. Its `employee_id` is the customer's current support rep.

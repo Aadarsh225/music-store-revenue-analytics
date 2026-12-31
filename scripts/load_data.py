@@ -1,4 +1,4 @@
-"""Create the tables and load every CSV in data/. Safe to rerun.
+"""Create the tables, load every CSV in data/ and build the reporting views. Safe to rerun.
 
 Usage: python scripts/load_data.py
 Reads PGHOST, PGPORT, PGDATABASE, PGUSER and PGPASSWORD from the environment or .env.
@@ -65,7 +65,8 @@ def main():
         cur.execute(sql.SQL("TRUNCATE {}").format(sql.SQL(", ").join(map(sql.Identifier, TABLES))))
         for table in TABLES:
             load_table(cur, table)
-    print("Load complete.")
+        cur.execute((ROOT / "sql" / "03_reporting_views.sql").read_text(encoding="utf-8"))
+    print("Load complete. Reporting views are ready.")
 
 
 if __name__ == "__main__":
