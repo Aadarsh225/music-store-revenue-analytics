@@ -94,3 +94,17 @@ Source: [sql/06_catalogue_analysis.sql](../sql/06_catalogue_analysis.sql)
 - **What to do:** test a "complete the album" offer for customers who buy several tracks from one album.
 
 An album order contains every track of an album with at least three tracks. This shows that the two kinds of order differ. It does not prove that promoting albums would make customers spend more overall.
+
+## Support reps
+
+Source: [sql/07_support_rep_analysis.sql](../sql/07_support_rep_analysis.sql)
+
+### 13. The gap between reps mostly reflects customer count and tenure
+
+- **What happened:** Jane Peacock has the most revenue (1,731.51), then Margaret Park (1,584.00) and Steve Johnson (1,393.92). Jane also has the most customers (21, compared with 20 and 18) and the longest tenure. Over the period when all three were employed, revenue per customer was 64.85 for Steve, 62.51 for Jane and 59.85 for Margaret. (Queries 1 and 2)
+- **Why it matters:** the rep with the lowest total has the highest revenue per customer once the comparison is fair. A ranking by total revenue would be misleading.
+- **What to do:** do not base rewards or reviews on total revenue. Compare revenue per customer over the same period.
+
+**The remaining gap is small.** It is 5.00 per customer over more than three years, while customers on each rep's list typically differ by about 19 to 23 in total revenue. (Query 3) With three reps, the data cannot show that one performs better than another.
+
+It also credits all sales to the current rep. Sales worth 614.79 took place before that rep was hired.
