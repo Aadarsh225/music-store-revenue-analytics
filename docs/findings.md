@@ -108,3 +108,25 @@ Source: [sql/07_support_rep_analysis.sql](../sql/07_support_rep_analysis.sql)
 **The remaining gap is small.** It is 5.00 per customer over more than three years, while customers on each rep's list typically differ by about 19 to 23 in total revenue. (Query 3) With three reps, the data cannot show that one performs better than another.
 
 It also credits all sales to the current rep. Sales worth 614.79 took place before that rep was hired.
+
+## Festival city
+
+Source: [sql/08_festival_city.sql](../sql/08_festival_city.sql)
+
+### 14. Prague is the best choice for a small test event
+
+- **What happened:** Prague scores 0.988 out of 1. São Paulo is second at 0.696 and Mountain View third at 0.661. Prague has the highest revenue (273.24), and its revenue grew 87.5% from 2017-2018 to 2019-2020. (Query 1)
+- **Why it matters:** the result does not depend on the chosen weights. Prague wins outright in all 55 weight mixes that give revenue at least 10%. It also stays first when each city's best customer is removed. (Queries 2 and 3)
+- **What to do:** run a small, low-cost event in Prague led by Rock, which is 51.8% of what its customers buy. Agree a target for new customers first, and only fund a full festival if the test meets it. (Query 4)
+
+**How cities were scored**
+
+| Measure | Weight | Reason |
+|---|---|---|
+| Revenue | 50% | The clearest sign of past demand |
+| Customer count | 30% | Shows whether demand comes from more than one person |
+| Growth | 20% | Shows direction, but is unreliable with so few customers |
+
+São Paulo wins only when revenue is given no weight. Both of its customers are on the churn-risk list, as are both customers in Berlin. Both Prague customers are active. (Query 5)
+
+**This is weak evidence for a large festival.** Prague has two customers, and no city has more. The data shows where existing customers spend most. It has nothing on city population, event costs, venue options or local demand, which the store needs to check before committing money.
