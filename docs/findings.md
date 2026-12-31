@@ -64,3 +64,33 @@ This list is a warning, not proof of loss. About 26% of past gaps between orders
 - **What to do:** keep existing customers buying, and consider a separate budget for finding new ones.
 
 The data starts in January 2017, so some of these customers may have joined earlier. The other groups have between 1 and 9 customers, which is too few to compare.
+
+## Catalogue
+
+Source: [sql/06_catalogue_analysis.sql](../sql/06_catalogue_analysis.sql)
+
+### 9. Rock leads almost everywhere
+
+- **What happened:** Rock earns 55.4% of revenue, followed by Metal (13.0%) and Alternative & Punk (10.3%). Together they earn 78.7%. Rock is the top genre in 23 of 24 countries; Argentina, with one customer, is the exception. (Queries 1 and 2)
+- **Why it matters:** one campaign theme can work across markets. Rock is also 37.0% of the catalogue, so part of its lead comes from having more to sell.
+- **What to do:** lead with Rock, using artists with wide appeal. Queen earns the most (190.08), and The Rolling Stones reach the most customers in the top 10 (47 of 59). (Query 3)
+
+### 10. Some small genres sell well for their size
+
+- **What happened:** Easy Listening sold 3.08 units per track, Alternative 2.93 and R&B/Soul 2.61, compared with 2.03 for Rock. (Query 1)
+- **Why it matters:** customers buy these genres often, given how few tracks the store offers.
+- **What to do:** try adding a few more tracks in these genres and check whether sales per track hold up. Easy Listening has only 24 tracks, so treat its result with care.
+
+### 11. Almost half the catalogue has never sold
+
+- **What happened:** 1,697 of 3,503 tracks (48.4%) have never sold, and 96 albums have not sold a single track. (Queries 4 and 5)
+- **Why it matters:** 210 of the 213 tracks listed at 1.99 have never sold. All 213 are TV, drama, comedy or science fiction, so the data cannot separate the effect of price from the type of content.
+- **What to do:** leave these titles out of the marketing plan and review whether to keep them. Also review Latin, which is 16.5% of the catalogue but 3.5% of revenue. The data has no storage or licence costs, so it cannot show what removing tracks would save.
+
+### 12. Album orders are worth twice as much
+
+- **What happened:** 111 of 614 orders (18.1%) were full albums, and they brought in 31.0% of revenue. Their average value is 13.14, compared with 6.46 for orders of individual tracks. (Query 6)
+- **Why it matters:** albums raise order value, which has otherwise stayed flat. 54 of 59 customers have bought at least one.
+- **What to do:** test a "complete the album" offer for customers who buy several tracks from one album.
+
+An album order contains every track of an album with at least three tracks. This shows that the two kinds of order differ. It does not prove that promoting albums would make customers spend more overall.
