@@ -1,2 +1,3 @@
 # Keep the source files byte for byte
 data/*.csv -text
+exports/*.csv -text

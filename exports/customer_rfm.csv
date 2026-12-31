@@ -1,0 +1,60 @@
+customer_id,customer_name,city,country,last_order,recency_days,orders,revenue,r_score,f_score,m_score,status,segment
+1,Luís Gonçalves,São José dos Campos,Brazil,2020-07-24,159,13,108.90,1,3,3,Active,Champions
+2,Leonie Köhler,Stuttgart,Germany,2020-11-21,39,11,82.17,2,2,2,Active,Core
+3,François Tremblay,Montréal,Canada,2020-05-16,228,9,99.99,1,1,3,Churn risk,High value at risk
+4,Bjørn Hansen,Oslo,Norway,2020-02-04,330,9,72.27,1,1,1,Churn risk,At risk
+5,František Wichterlová,Prague,Czech Republic,2020-11-12,48,18,144.54,2,3,3,Active,Champions
+6,Helena Holý,Prague,Czech Republic,2020-10-23,68,12,128.70,2,3,3,Active,Champions
+7,Astrid Gruber,Vienne,Austria,2020-08-26,126,9,69.30,1,1,1,Active,Low engagement
+8,Daan Peeters,Brussels,Belgium,2019-09-21,466,7,60.39,1,1,1,Churn risk,At risk
+9,Kara Nielsen,Copenhagen,Denmark,2020-01-29,336,10,37.62,1,2,1,Churn risk,At risk
+10,Eduardo Martins,São Paulo,Brazil,2020-06-25,188,12,60.39,1,3,1,Churn risk,At risk
+11,Alexandre Rocha,São Paulo,Brazil,2020-06-24,189,10,69.30,1,2,1,Churn risk,At risk
+12,Roberto Almeida,Rio de Janeiro,Brazil,2020-11-23,37,11,82.17,2,2,2,Active,Core
+13,Fernanda Ramos,Brasília,Brazil,2020-11-28,32,15,106.92,3,3,3,Active,Champions
+14,Mark Philips,Edmonton,Canada,2020-12-20,10,10,29.70,3,2,1,Active,Core
+15,Jennifer Peterson,Vancouver,Canada,2020-12-18,12,9,66.33,3,1,1,Active,Low engagement
+16,Frank Harris,Mountain View,USA,2020-11-20,40,8,74.25,2,1,2,Active,Core
+17,Jack Smith,Redmond,USA,2020-09-11,110,12,98.01,2,3,3,Active,Champions
+18,Michelle Brooks,New York,USA,2020-03-05,300,8,79.20,1,1,2,Churn risk,At risk
+19,Tim Goyer,Cupertino,USA,2020-04-14,260,9,54.45,1,1,1,Churn risk,At risk
+20,Dan Miller,Mountain View,USA,2020-12-29,1,12,95.04,3,3,3,Active,Champions
+21,Kathy Chase,Reno,USA,2020-12-09,21,11,91.08,3,2,3,Active,Core
+22,Heather Leacock,Orlando,USA,2020-10-30,61,12,92.07,2,3,3,Active,Champions
+23,John Gordon,Boston,USA,2020-11-27,33,10,66.33,3,2,1,Active,Core
+24,Frank Ralston,Chicago,USA,2020-10-25,66,8,71.28,2,1,1,Active,Low engagement
+25,Victor Stevens,Madison,USA,2020-10-21,70,10,76.23,2,2,2,Active,Core
+26,Richard Cunningham,Fort Worth,USA,2020-12-10,20,12,86.13,3,3,3,Active,Champions
+27,Patrick Gray,Tucson,USA,2020-10-16,75,9,84.15,2,1,2,Active,Core
+28,Julia Barnett,Salt Lake City,USA,2020-10-20,71,10,72.27,2,2,2,Active,Core
+29,Robert Brown,Toronto,Canada,2020-12-08,22,4,40.59,3,1,1,Active,Low engagement
+30,Edward Francis,Ottawa,Canada,2020-10-31,60,13,91.08,2,3,3,Active,Champions
+31,Martha Silk,Halifax,Canada,2020-11-24,36,11,62.37,3,2,1,Active,Core
+32,Aaron Mitchell,Winnipeg,Canada,2020-10-26,65,8,70.29,2,1,1,Active,Low engagement
+33,Ellie Sullivan,Yellowknife,Canada,2020-12-27,3,12,75.24,3,3,2,Active,Core
+34,João Fernandes,Lisbon,Portugal,2020-10-13,78,13,102.96,2,3,3,Active,Champions
+35,Madalena Sampaio,Porto,Portugal,2020-12-17,13,16,82.17,3,3,2,Active,Core
+36,Hannah Schneider,Berlin,Germany,2020-04-07,267,11,85.14,1,2,2,Churn risk,At risk
+37,Fynn Zimmermann,Frankfurt,Germany,2020-09-27,94,10,94.05,2,2,3,Active,Core
+38,Niklas Schröder,Berlin,Germany,2020-04-22,252,9,73.26,1,1,2,Churn risk,At risk
+39,Camille Bernard,Paris,France,2020-04-11,263,9,79.20,1,1,2,Churn risk,At risk
+40,Dominique Lefebvre,Paris,France,2020-10-31,60,9,72.27,2,1,2,Active,Core
+41,Marc Dubois,Lyon,France,2020-11-12,48,9,64.35,2,1,1,Active,Low engagement
+42,Wyatt Girard,Bordeaux,France,2020-11-27,33,11,99.99,3,2,3,Active,Core
+43,Isabelle Mercier,Dijon,France,2020-05-02,242,12,73.26,1,3,2,Churn risk,At risk
+44,Terhi Hämäläinen,Helsinki,Finland,2020-12-08,22,11,79.20,3,2,2,Active,Core
+45,Ladislav Kovács,Budapest,Hungary,2020-10-19,72,10,78.21,2,2,2,Active,Core
+46,Hugh O'Reilly,Dublin,Ireland,2020-12-12,18,13,114.84,3,3,3,Active,Champions
+47,Lucas Mancini,Rome,Italy,2020-10-06,85,9,50.49,2,1,1,Active,Low engagement
+48,Johannes Van der Berg,Amsterdam,Netherlands,2020-04-27,247,10,65.34,1,2,1,Churn risk,At risk
+49,Stanisław Wójcik,Warsaw,Poland,2020-12-20,10,10,76.23,3,2,2,Active,Core
+50,Enrique Muñoz,Madrid,Spain,2020-06-10,203,11,98.01,1,3,3,Churn risk,High value at risk
+51,Joakim Johansson,Stockholm,Sweden,2020-11-17,43,10,75.24,2,2,2,Active,Core
+52,Emma Jones,London,United Kingdom,2020-12-27,3,8,68.31,3,1,1,Active,Low engagement
+53,Phil Hughes,London,United Kingdom,2020-12-30,0,11,98.01,3,3,3,Active,Champions
+54,Steve Murray,Edinburgh,United Kingdom,2020-03-25,280,9,79.20,1,2,2,Churn risk,At risk
+55,Mark Taylor,Sidney,Australia,2020-12-21,9,10,81.18,3,2,2,Active,Core
+56,Diego Gutiérrez,Buenos Aires,Argentina,2020-07-05,178,5,39.60,1,1,1,Active,Low engagement
+57,Luis Rojas,Santiago,Chile,2020-06-09,204,13,97.02,1,3,3,Churn risk,High value at risk
+58,Manoj Pareek,Delhi,India,2020-07-15,168,13,111.87,1,3,3,Active,Champions
+59,Rishabh Mishra,Bangalore,India,2020-12-19,11,8,71.28,3,1,1,Active,Low engagement
