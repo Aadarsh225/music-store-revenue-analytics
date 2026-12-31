@@ -1,0 +1,53 @@
+name: Data tests
+
+on: push
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_DB: music_store
+          POSTGRES_HOST_AUTH_METHOD: trust # temporary database, so no password is needed
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    env:
+      PGHOST: localhost
+      PGPORT: 5432
+      PGDATABASE: music_store
+      PGUSER: postgres
+      PGPASSWORD: not-used
+
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Load the data
+        run: python scripts/load_data.py
+      - name: Load it again to prove it is safe to rerun
+        run: python scripts/load_data.py
+      - name: Run every analysis query
+        run: |
+          for file in sql/0[4-8]_*.sql; do
+            psql -v ON_ERROR_STOP=1 -q -f "$file" > /dev/null
+          done
+      - name: Build the Power BI exports
+        run: python scripts/export_powerbi.py
+      - name: Run the tests
+        run: pytest
