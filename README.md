@@ -42,6 +42,15 @@ copy .env.example .env
 
 On macOS or Linux, use `source .venv/bin/activate` and `cp .env.example .env`. Then put your own database details in `.env`. Git ignores that file.
 
+Create the database once, then load the data:
+
+```
+createdb -U postgres music_store
+python scripts/load_data.py
+```
+
+You can rerun the load at any time. It replaces the contents of the 11 tables, and keeps the previous data if anything fails.
+
 ## Data source
 
 The dataset comes from [avishek-choudhary/Music-Store-Analysis](https://github.com/avishek-choudhary/Music-Store-Analysis). All queries and text in this repository are written from scratch.
